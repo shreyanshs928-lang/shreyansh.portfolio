@@ -1,4 +1,5 @@
 import React, { useContext, useState } from 'react';
+import { motion } from 'framer-motion';
 import { CursorContext } from '../../context/CursorContext';
 import { 
   ArrowDown, 
@@ -86,45 +87,49 @@ export const Hero = ({ heroData, aboutData, profileData }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           
           {/* ------------------------------------------------------
-              BENTO CARD 1: BIG NAME & INTRO (Span 7)
+              BENTO CARD 1: BIG CURSIVE NAME & INTRO (Span 7 — Dark Obsidian)
              ------------------------------------------------------ */}
-          <div className="lg:col-span-7 bento-card p-7 sm:p-9 bg-white border border-slate-200/90 rounded-3xl shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-7 bento-card-dark spell-sheen p-7 sm:p-10 flex flex-col justify-between"
+          >
             <div>
               {/* Micro badge */}
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-[11px] font-mono font-semibold text-slate-600 mb-5">
-                <span className="w-1.5 h-1.5 rounded-full bg-indigo-600" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-mono font-medium text-[#E5E0D5] mb-6">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#C85A32]" />
                 <span>MULTIDISCIPLINARY DESIGNER</span>
               </div>
 
-              {/* Big Name */}
-              <h1 className="display-font text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-[-0.035em] text-slate-900 leading-[0.92] uppercase select-none">
-                Shreyansh<br />
-                <span className="text-slate-800">Singh</span>
+              {/* Creative Cursive Name — exclusively for the name */}
+              <h1 className="cursive-name text-6xl sm:text-7xl md:text-8xl lg:text-[6.25rem] text-[#F6F4EF] select-none py-1">
+                Shreyansh <span className="text-[#E07A5F]">Singh</span>
               </h1>
 
               {/* Short Intro placed directly at the bottom of the name */}
-              <div className="mt-6 space-y-4 max-w-xl">
-                <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+              <div className="mt-6 space-y-5 max-w-xl">
+                <p className="body-sleek text-base sm:text-lg text-[#CBD2DE] leading-relaxed font-light">
                   {bio}
                 </p>
 
                 {/* Disciplines Chips */}
-                <div className="pt-2 flex flex-wrap gap-2 text-xs font-mono text-slate-600 font-medium">
-                  <span className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200/60 hover:bg-white hover:border-indigo-400 transition-colors">UI/UX SYSTEMS</span>
-                  <span className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200/60 hover:bg-white hover:border-indigo-400 transition-colors">FLIGHT TELEMETRY</span>
-                  <span className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200/60 hover:bg-white hover:border-indigo-400 transition-colors">BRAND IDENTITY</span>
-                  <span className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200/60 hover:bg-white hover:border-indigo-400 transition-colors">MOTION & VIDEO</span>
-                  <span className="px-3 py-1 rounded-lg bg-slate-100 border border-slate-200/60 hover:bg-white hover:border-indigo-400 transition-colors">EDITORIAL PRINT</span>
+                <div className="pt-1 flex flex-wrap gap-2 text-[11px] font-mono text-[#D5DCE6] font-normal">
+                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/15 hover:bg-[#C85A32]/20 hover:border-[#C85A32]/60 hover:text-white transition-all duration-200">UI/UX SYSTEMS</span>
+                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/15 hover:bg-[#1F7A8C]/25 hover:border-[#2A9D8F]/60 hover:text-white transition-all duration-200">FLIGHT TELEMETRY</span>
+                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/15 hover:bg-[#C85A32]/20 hover:border-[#C85A32]/60 hover:text-white transition-all duration-200">BRAND IDENTITY</span>
+                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/15 hover:bg-[#1F7A8C]/25 hover:border-[#2A9D8F]/60 hover:text-white transition-all duration-200">MOTION & VIDEO</span>
+                  <span className="px-3 py-1 rounded-lg bg-white/5 border border-white/15 hover:bg-[#C85A32]/20 hover:border-[#C85A32]/60 hover:text-white transition-all duration-200">EDITORIAL PRINT</span>
                 </div>
               </div>
             </div>
 
             {/* Action Buttons & Social Links */}
-            <div className="pt-8 border-t border-slate-100 mt-8 flex flex-wrap items-center justify-between gap-4">
+            <div className="pt-8 border-t border-white/10 mt-8 flex flex-wrap items-center justify-between gap-4">
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href="#work"
-                  className="btn btn-primary px-6 py-3 text-sm rounded-full shadow-sm hover:shadow-md transition-all flex items-center gap-2"
+                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-heading font-semibold rounded-full bg-[#C85A32] text-white border border-[#C85A32] hover:bg-[#D96B43] hover:-translate-y-0.5 active:scale-[0.98] shadow-lg shadow-[#C85A32]/25 transition-all"
                   onMouseEnter={(e) => {
                     setMagneticElement(e.currentTarget);
                     triggerHover('Explore');
@@ -140,7 +145,7 @@ export const Hero = ({ heroData, aboutData, profileData }) => {
                     href={resumeLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn btn-secondary px-5 py-3 text-sm rounded-full flex items-center gap-2"
+                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-heading font-semibold rounded-full bg-white/10 text-[#F6F4EF] border border-white/20 hover:bg-white/20 hover:-translate-y-0.5 active:scale-[0.98] transition-all"
                     onMouseEnter={(e) => {
                       setMagneticElement(e.currentTarget);
                       triggerHover('Resume');
@@ -220,7 +225,7 @@ export const Hero = ({ heroData, aboutData, profileData }) => {
                 )}
               </div>
             </div>
-          </div>
+          </motion.div>
 
           {/* ------------------------------------------------------
               BENTO CARD 2: EDITORIAL PORTRAIT (Span 5)

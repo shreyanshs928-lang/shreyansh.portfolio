@@ -8,48 +8,51 @@
    ============================================================= */
 
 :root {
-  /* Surface & Canvas */
-  --bg-canvas: #FAFAF9;
+  /* Surface & Canvas — Soothing Warm Light + Deep Obsidian Dark Pairing */
+  --bg-canvas: #F6F4EF;
   --bg-surface: #FFFFFF;
   --bg-surface-elevated: #FFFFFF;
-  --bg-surface-subtle: #F1F5F9;
-  --bg-surface-hover: #F8FAFC;
+  --bg-surface-subtle: #EDEAE2;
+  --bg-surface-hover: #FAF9F6;
+  --bg-dark: #0F141E;
+  --bg-dark-elevated: #171E2C;
 
-  /* Accent Color Palette */
-  --accent-indigo: #4F46E5;
-  --accent-violet: #6366F1;
-  --accent-amber: #F97316;
-  --accent-coral: #FB7185;
-  --accent-mint: #10B981;
-  --accent-cyan: #06B6D4;
+  /* Punchy yet Soothing Accent Color Palette */
+  --accent-indigo: #1F7A8C;
+  --accent-violet: #C85A32;
+  --accent-amber: #C85A32;
+  --accent-coral: #D96B43;
+  --accent-mint: #1F7A8C;
+  --accent-cyan: #2A9D8F;
 
   /* Typography Colors (High Contrast Legibility) */
-  --text-primary: #0F172A;
-  --text-secondary: #334155;
-  --text-muted: #64748B;
-  --text-subtle: #94A3B8;
+  --text-primary: #141923;
+  --text-secondary: #3D4554;
+  --text-muted: #646D7D;
+  --text-subtle: #8B93A1;
 
   /* Hairline Borders */
-  --border-subtle: rgba(15, 23, 42, 0.08);
-  --border-medium: rgba(15, 23, 42, 0.12);
-  --border-accent: rgba(79, 70, 229, 0.25);
+  --border-subtle: rgba(15, 20, 30, 0.08);
+  --border-medium: rgba(15, 20, 30, 0.14);
+  --border-accent: rgba(200, 90, 50, 0.35);
 
   /* Shadows */
-  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
-  --shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.06), 0 4px 6px -2px rgba(15, 23, 42, 0.03);
-  --shadow-xl: 0 24px 48px -12px rgba(15, 23, 42, 0.08);
-  --shadow-glow: 0 0 30px rgba(99, 102, 241, 0.18);
+  --shadow-sm: 0 1px 3px 0 rgba(15, 20, 30, 0.04), 0 1px 2px -1px rgba(15, 20, 30, 0.04);
+  --shadow-md: 0 4px 10px -2px rgba(15, 20, 30, 0.05), 0 2px 4px -2px rgba(15, 20, 30, 0.03);
+  --shadow-lg: 0 14px 28px -6px rgba(15, 20, 30, 0.08), 0 4px 8px -2px rgba(15, 20, 30, 0.04);
+  --shadow-xl: 0 24px 48px -12px rgba(15, 20, 30, 0.12);
+  --shadow-glow: 0 0 32px rgba(31, 122, 140, 0.18);
 
-  /* Typography */
-  --font-display: 'Space Grotesk', -apple-system, sans-serif;
+  /* Typography: Formal Bold Headings + Thin Sleek Body + Creative Hero Cursive */
+  --font-display: 'Plus Jakarta Sans', -apple-system, sans-serif;
   --font-heading: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-cursive: 'Great Vibes', cursive;
   --font-body: 'Inter', -apple-system, sans-serif;
 
   /* Gradients */
-  --gradient-brand: linear-gradient(135deg, #4F46E5 0%, #F97316 100%);
-  --gradient-indigo-cyan: linear-gradient(135deg, #4F46E5 0%, #06B6D4 100%);
-  --gradient-dark: linear-gradient(135deg, #0F172A 0%, #334155 100%);
+  --gradient-brand: linear-gradient(135deg, #1F7A8C 0%, #C85A32 100%);
+  --gradient-indigo-cyan: linear-gradient(135deg, #0F141E 0%, #1F7A8C 100%);
+  --gradient-dark: linear-gradient(135deg, #0F141E 0%, #1E2738 100%);
 
   /* Legacy aliases for compatibility */
   --bg-base: var(--bg-canvas);
@@ -57,9 +60,9 @@
   --bg-color: var(--bg-canvas);
   --bg-card: var(--bg-surface);
   --bg-card-hover: var(--bg-surface-hover);
-  --accent: var(--accent-indigo);
-  --accent-hover: #4338CA;
-  --text-white: #0F172A;
+  --accent: #C85A32;
+  --accent-hover: #B04C27;
+  --text-white: #141923;
   --text-main: var(--text-primary);
   --header-height: 80px;
 }
@@ -70,6 +73,7 @@ html {
   background-color: var(--bg-canvas);
   color: var(--text-primary);
   font-family: var(--font-body);
+  font-weight: 300;
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -229,16 +233,43 @@ section {
 .bento-card {
   position: relative;
   background: #FFFFFF;
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 20, 30, 0.08);
   border-radius: 24px;
-  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.02), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.2s ease;
+  box-shadow: 0 2px 6px -1px rgba(15, 20, 30, 0.03);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
   overflow: hidden;
 }
 
 .bento-card:hover {
-  border-color: rgba(15, 23, 42, 0.16);
-  box-shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.07);
+  transform: translateY(-4px);
+  border-color: rgba(200, 90, 50, 0.28);
+  box-shadow: 0 18px 38px -12px rgba(15, 20, 30, 0.11);
+}
+
+/* Dark Obsidian Bento Card for punchy dark + light rhythm */
+.bento-card-dark {
+  position: relative;
+  background: linear-gradient(145deg, #0F141E 0%, #171E2C 100%);
+  color: #F6F4EF;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 16px 36px -14px rgba(15, 20, 30, 0.45);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+  overflow: hidden;
+}
+
+.bento-card-dark:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200, 90, 50, 0.45);
+  box-shadow: 0 24px 48px -14px rgba(15, 20, 30, 0.55);
+}
+
+/* Creative cursive display font exclusively for the Hero name */
+.cursive-name {
+  font-family: var(--font-cursive);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
 }
 
 /* Design Spells: Interactive specular highlight and magnetic micro-sheens */
@@ -254,14 +285,35 @@ section {
   left: -100%;
   width: 50%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
   transform: skewX(-20deg);
-  transition: left 0.75s ease;
+  transition: left 0.75s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: none;
 }
 
 .spell-sheen:hover::after {
   left: 200%;
+}
+
+/* Tactile button micro-interactions */
+.btn:active {
+  transform: scale(0.97) translateY(0);
+}
+
+/* Sleek thin body utility */
+.body-sleek {
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: -0.005em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bento-card,
+  .bento-card-dark,
+  .btn,
+  .spell-sheen::after {
+    transition: none !important;
+  }
 }
 
 /* Buttons */
@@ -281,18 +333,18 @@ section {
 }
 
 .btn-primary {
-  background: #0F172A;
-  color: #FFFFFF;
-  border: 1px solid #0F172A;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  background: #0F141E;
+  color: #F6F4EF;
+  border: 1px solid #0F141E;
+  box-shadow: 0 4px 12px rgba(15, 20, 30, 0.18);
 }
 
 .btn-primary:hover {
-  background: #4F46E5;
-  border-color: #4F46E5;
+  background: #C85A32;
+  border-color: #C85A32;
   color: #FFFFFF;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+  box-shadow: 0 10px 22px rgba(200, 90, 50, 0.28);
 }
 
 .btn-secondary {

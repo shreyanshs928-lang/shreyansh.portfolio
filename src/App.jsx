@@ -240,7 +240,7 @@ const PortfolioHome = () => {
   }
 
   return (
-    <div className="relative min-h-screen bg-[#FAFAF9] text-slate-900 selection:bg-indigo-600 selection:text-white">
+    <div className="relative min-h-screen bg-[#F6F4EF] text-[#141923] selection:bg-[#C85A32] selection:text-white">
       {/* Light dot grid texture */}
       <div className="fixed inset-0 pointer-events-none z-0 light-dot-grid opacity-60" />
 

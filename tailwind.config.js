@@ -33,8 +33,9 @@ export default {
         screen: ["100vh", "100dvh"],
       },
       fontFamily: {
-        display: ["'Space Grotesk'", "sans-serif"],
+        display: ["'Plus Jakarta Sans'", "sans-serif"],
         heading: ["'Plus Jakarta Sans'", "sans-serif"],
+        cursive: ["'Great Vibes'", "cursive"],
         sans: ["'Inter'", "sans-serif"],
         mono: ["'JetBrains Mono'", "monospace"],
       }
