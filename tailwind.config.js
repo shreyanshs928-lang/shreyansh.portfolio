@@ -17,7 +17,7 @@ export default {
           coral: "#FB7185",
           mint: "#10B981"
         },
-        base: "#070B18",
+        "legacy-base": "#070B18",
         panel: "#0D1117",
         card: "#12172a",
         accent: "var(--accent)",

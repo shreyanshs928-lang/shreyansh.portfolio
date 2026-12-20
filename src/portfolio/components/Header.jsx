@@ -50,7 +50,6 @@ export const Header = ({ floating = false, isPastHero = true }) => {
   const navItems = [
     { label: 'Selected Works', href: '#work' },
     { label: 'Disciplines', href: '#disciplines' },
-    { label: 'About & Creed', href: '#about' },
     { label: 'Skills', href: '#skills' },
     { label: 'Timeline', href: '#experience' },
     { label: 'Contact', href: '#contact' }
@@ -178,11 +177,11 @@ export const Header = ({ floating = false, isPastHero = true }) => {
 
   // Embedded Header inside the Top of Hero
   return (
-    <header className="header header--embedded w-full pt-6 pb-4" id="main-header" data-nav="true">
-      <div className="container flex items-center justify-between">
+    <header className="header header--embedded w-full pt-5 pb-4" id="main-header" data-nav="true">
+      <div className="container flex items-center justify-between gap-3">
         <a
           href="#hero"
-          className="logo text-xl"
+          className="logo text-base sm:text-xl whitespace-nowrap shrink-0"
           onMouseEnter={(e) => {
             setMagneticElement(e.currentTarget);
             triggerHover('Home');
@@ -203,17 +202,17 @@ export const Header = ({ floating = false, isPastHero = true }) => {
         </div>
 
         {/* Right Action: Links & Talk */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <nav className="hidden md:flex items-center gap-1">
             <a href="#work" className="nav-link">Work</a>
             <a href="#disciplines" className="nav-link">Disciplines</a>
-            <a href="#about" className="nav-link">About</a>
+            <a href="#skills" className="nav-link">Skills</a>
             <a href="#experience" className="nav-link">Timeline</a>
           </nav>
 
           <a
             href="#contact"
-            className="btn btn-primary text-xs sm:text-sm py-2 px-4 rounded-full"
+            className="btn btn-primary text-xs sm:text-sm py-2 px-3 sm:px-4 rounded-full whitespace-nowrap"
             onMouseEnter={(e) => {
               setMagneticElement(e.currentTarget);
               triggerHover('Contact');
@@ -221,7 +220,7 @@ export const Header = ({ floating = false, isPastHero = true }) => {
             onMouseLeave={triggerDefault}
           >
             <span>Get in Touch</span>
-            <ArrowUpRight size={15} />
+            <ArrowUpRight size={14} />
           </a>
         </div>
       </div>
