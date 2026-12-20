@@ -107,7 +107,7 @@ export default function ImageUploader({ section, value, onChange, placeholder = 
               </div>
               <div className="text-xs">
                 <p className="text-white font-medium truncate max-w-[200px]">Uploaded Asset</p>
-                <a href={value} target="_blank" rel="noreferrer" className="text-[#6366f1] hover:underline">
+                <a href={value} target="_blank" rel="noopener noreferrer" className="text-[#6366f1] hover:underline">
                   View full image
                 </a>
               </div>

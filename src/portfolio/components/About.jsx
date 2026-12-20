@@ -4,6 +4,7 @@ import { useFadeInOnScroll } from '../../hooks/useFadeInOnScroll';
 import { CursorContext } from '../../context/CursorContext';
 import { Sparkles, Award, Compass, HeartHandshake, CheckCircle2 } from 'lucide-react';
 import ProjectImage from '../../components/ui/ProjectImage';
+import { sanitizeHtml } from '../../utils/sanitize';
 
 export const About = ({ aboutData, profileData }) => {
   const containerRef = useRef(null);
@@ -69,7 +70,7 @@ export const About = ({ aboutData, profileData }) => {
 
             <div
               className="text-slate-600 text-sm sm:text-base leading-relaxed space-y-4"
-              dangerouslySetInnerHTML={{ __html: paragraph }}
+              dangerouslySetInnerHTML={{ __html: sanitizeHtml(paragraph) }}
             />
 
             {/* Key Accomplishments Checklist */}

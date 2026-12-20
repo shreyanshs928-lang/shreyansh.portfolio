@@ -14,6 +14,7 @@ import {
   Check
 } from 'lucide-react';
 import Software3DLogos from '../../components/3d/Software3DLogos';
+import { sanitizeHtml } from '../../utils/sanitize';
 
 // Behance custom SVG icon
 const BehanceIcon = ({ size = 18 }) => (
@@ -325,7 +326,7 @@ export const Hero = ({ heroData, aboutData, profileData }) => {
               {/* Bio Story */}
               <div 
                 className="text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3"
-                dangerouslySetInnerHTML={{ __html: aboutParagraph }}
+                dangerouslySetInnerHTML={{ __html: sanitizeHtml(aboutParagraph) }}
               />
 
               {/* Quote spell */}
